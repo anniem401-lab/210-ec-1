@@ -1,4 +1,5 @@
-// Annie Morales
+// COMSC-210 | Extra Credit 1 | Annie Morales
+// IDE used: Visual Studio 2019
 // 5.1 mortgageCalculator2
 
 #include <cmath>
@@ -32,3 +33,4 @@ int main()
 	cout.setf(ios::fixed | ios::showpoint);
 	cout << setprecision(2) << "Monthly payment = " << monthlyPayment << endl;
 }
+
